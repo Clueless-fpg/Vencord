@@ -53,6 +53,7 @@
         "@vencord/discord-types": "workspace:",
         "diff": "catalog:",
         "esbuild": "catalog:",
+        "eslint": "^10.16.0",
         "eslint-plugin-path-alias": "catalog:",
         "eslint-plugin-simple-header": "catalog:",
         "eslint-plugin-simple-import-sort": "catalog:",
